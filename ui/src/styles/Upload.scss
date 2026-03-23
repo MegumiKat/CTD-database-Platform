@@ -1,0 +1,248 @@
+.upload-form {
+  &-module {
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 24px;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s;
+
+    &:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    &-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 24px;
+      padding: 0 0 12px 0;
+      border-bottom: 2px solid #1890ff;
+      color: #1890ff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      .emoji-icon {
+        font-size: 20px;
+      }
+    }
+
+    &-content {
+      padding: 0 16px;
+    }
+  }
+
+  &-upload {
+    &-card {
+      width: 300px;
+      height: 100px;
+      margin-bottom: 4px;
+    }
+
+    &-button {
+      border: 0;
+      background: none;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+
+  &-actions {
+    margin-left: 40px;
+    margin-top: 40px;
+  }
+}
+
+// 老化时间卡片样式
+.aging-time-card {
+  margin-bottom: 24px;
+  padding: 20px;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  position: relative;
+  transition: all 0.3s;
+  background-color: #fff;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-color: #d9d9d9;
+  }
+
+  // 基准点卡片特殊样式
+  &.aging-time-card-base {
+    border-left: 3px solid #52c41a;
+  }
+
+  // 标题栏样式
+  .aging-time-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 12px;
+  }
+
+  // 标题样式
+  .aging-time-title {
+    margin: 0;
+    color: #1890ff;
+    font-size: 16px;
+    font-weight: 600;
+
+    span[role='img'] {
+      margin-right: 8px;
+    }
+  }
+
+  // 删除按钮样式
+  .aging-time-delete-btn {
+    border-radius: 50%;
+    height: 32px;
+    width: 32px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &:hover {
+      background-color: #fff1f0;
+    }
+  }
+
+  // 老化时间输入框样式
+  .aging-time-input {
+    margin-bottom: 24px;
+
+    .ant-input {
+      border-radius: 4px;
+
+      &:focus {
+        border-color: #1890ff;
+        box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+      }
+    }
+  }
+
+  // 报告上传网格布局
+  .aging-time-reports-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 100%;
+    margin-bottom: 16px;
+
+    .aging-time-report-item {
+      flex: 1;
+      min-width: 200px;
+      margin-bottom: 0;
+    }
+  }
+
+  // 报告项样式
+  .aging-time-report-item {
+    .ant-form-item-label > label {
+      font-weight: 500;
+      color: #333;
+    }
+  }
+
+  // 上传图标样式
+  .upload-icon {
+    font-size: 24px;
+    margin-bottom: 8px;
+    color: #1890ff;
+  }
+
+  // 基准点徽章
+  .aging-time-base-badge {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: #52c41a;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    z-index: 1;
+  }
+}
+
+// 上传组件样式
+.upload-form-upload-card {
+  .ant-upload-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    .ant-upload-list-item {
+      margin: 0 !important;
+    }
+  }
+
+  // 确保上传按钮与列表项大小一致
+  .ant-upload.ant-upload-select {
+    margin: 0;
+  }
+}
+
+// 添加按钮容器
+.aging-time-add-container {
+  text-align: center;
+  margin-top: 24px;
+  margin-bottom: 16px;
+}
+
+// 添加按钮样式
+.aging-time-add-btn {
+  width: 60%;
+  height: 40px;
+  border-color: #1890ff;
+  color: #1890ff;
+
+  &:hover {
+    color: #40a9ff;
+    border-color: #40a9ff;
+    background-color: rgba(24, 144, 255, 0.05);
+  }
+}
+
+.aging-time-grade-upload-row {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  width: 100%;
+  margin-bottom: 16px;
+
+  > div {
+    flex: 1;
+  }
+
+  .grade-label-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    min-width: 80px;
+    max-width: 120px;
+  }
+}
+
+// 响应式布局
+@media (max-width: 768px) {
+  .aging-time-reports-grid {
+    flex-direction: column;
+
+    .aging-time-report-item {
+      width: 100%;
+    }
+  }
+}

@@ -1,0 +1,32 @@
+:root {
+  --ev-c-white: #1b1b1f; /* 黑色 */
+  --ev-c-white-soft: #222222; /* 深灰色 */
+  --ev-c-white-mute: #282828; /* 浅灰色 */
+
+  --ev-c-black: #ffffff; /* 白色 */
+  --ev-c-black-soft: #f8f8f8; /* 浅白色 */
+  --ev-c-black-mute: #f2f2f2; /* 更浅的白色 */
+
+  --ev-c-gray-1: #e0e0e0; /* 浅灰色 */
+  --ev-c-gray-2: #d0d0d0; /* 中灰色 */
+  --ev-c-gray-3: #c0c0c0; /* 深灰色 */
+
+  --ev-c-text-1: rgba(0, 0, 0, 0.86); /* 黑色文字 */
+  --ev-c-text-2: rgba(0, 0, 0, 0.6); /* 灰色文字 */
+  --ev-c-text-3: rgba(0, 0, 0, 0.38); /* 更浅的灰色文字 */
+
+  --ev-button-alt-border: transparent;
+  --ev-button-alt-text: var(--ev-c-text-1);
+  --ev-button-alt-bg: var(--ev-c-gray-3);
+  --ev-button-alt-hover-border: transparent;
+  --ev-button-alt-hover-text: var(--ev-c-text-1);
+  --ev-button-alt-hover-bg: var(--ev-c-gray-2);
+}
+
+:root {
+  --color-background: var(--ev-c-black); /* 白色背景 */
+  --color-background-soft: var(--ev-c-black-soft); /* 浅白色背景 */
+  --color-background-mute: var(--ev-c-black-mute); /* 更浅的白色背景 */
+
+  --color-text: var(--ev-c-text-1); /* 黑色文字 */
+}

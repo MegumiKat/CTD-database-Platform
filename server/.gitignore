@@ -1,0 +1,21 @@
+# virtual environment
+venv
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Editor directories and files
+.idea
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+
+# credential data
+.env.production
+.env
+init_env.py
+pandasai.log
+secrets/*

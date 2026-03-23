@@ -1,0 +1,8 @@
+@import './base.css';
+
+body {
+  overflow: hidden;
+  background-image: url('@/assets/wavy-lines.svg');
+  background-size: cover;
+  user-select: none;
+}

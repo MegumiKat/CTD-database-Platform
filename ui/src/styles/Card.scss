@@ -1,0 +1,35 @@
+.card-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: linear-gradient(135deg, #04befe 10%, #6253e1 100%);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    margin: 10px;
+    flex: 1 1 200px;
+
+    &:hover {
+        transform: translateY(-5px);
+    }
+
+    .card-icon {
+        font-size: 48px;
+        color: #fff;
+    }
+
+    .card-title {
+        font-size: 24px;
+        font-weight: bold;
+        color: #fff;
+        margin-top: 10px;
+    }
+}

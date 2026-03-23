@@ -1,0 +1,219 @@
+.dashboard-card {
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.data-source-card {
+  margin-bottom: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.chart-card {
+  margin-top: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.select-container {
+  width: 100%;
+}
+
+.remove-button {
+  border-radius: 4px;
+}
+
+.chart-container {
+  height: 500px;
+  margin-top: 12px;
+
+  .recharts-wrapper {
+    margin-bottom: 60px;
+  }
+}
+
+// Base color variables
+$primary-color: #1890ff;
+$success-color: #52c41a;
+$warning-color: #faad14;
+$error-color: #f5222d;
+$border-color: #f0f0f0;
+$box-shadow: 0 2px 8px rgba(0, 0, 0, 0.09);
+
+.dashboard-container {
+  padding: 16px;
+
+  // Filter card styles
+  .filter-card {
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: $box-shadow;
+
+    .filter-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .filter-item {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+
+      .filter-label {
+        font-weight: 500;
+        color: rgba(0, 0, 0, 0.85);
+      }
+
+      .filter-select {
+        &.ant-select-multiple {
+          .ant-select-selection-item {
+            background: #f0f7ff;
+            border: 1px solid #d6e4ff;
+            border-radius: 4px;
+            margin: 2px;
+
+            // Ensure tag text does not overflow
+            max-width: 100%;
+            overflow: hidden;
+            text-overflow: ellipsis;
+
+            &:hover {
+              background: #e6f0ff;
+            }
+          }
+
+          .ant-select-selection-overflow {
+            flex-wrap: wrap;
+            max-height: 100px; // Set a maximum height
+            overflow-y: auto; // Allow vertical scrolling
+            padding: 2px;
+          }
+        }
+      }
+    }
+  }
+
+  // Chart card styles
+  .chart-card {
+    border-radius: 8px;
+    box-shadow: $box-shadow;
+
+    .chart-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+
+      .chart-title {
+        font-size: 18px;
+      }
+    }
+
+    .chart-container {
+      height: 500px;
+      margin-top: 12px;
+
+      .recharts-xAxis .recharts-cartesian-axis-tick-value {
+        font-size: 12px; // Reduce font size
+      }
+    }
+  }
+
+  // Custom tooltip styles
+  .custom-tooltip {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 6px;
+    padding: 12px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+    border: 1px solid #eee;
+    min-width: 180px;
+
+    .tooltip-label {
+      margin: 0;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .tooltip-item {
+      margin-top: 8px;
+      display: flex;
+      align-items: flex-start;
+
+      .tooltip-marker {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        margin-right: 8px;
+        margin-top: 4px;
+      }
+
+      .tooltip-content {
+        font-size: 13px;
+
+        .tooltip-value {
+          font-weight: bold;
+          font-size: 14px;
+          margin-top: 4px;
+        }
+      }
+    }
+  }
+
+  // Responsive layout
+  @media (max-width: 768px) {
+    padding: 8px;
+
+    .filter-card {
+      .filter-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+    }
+
+    .chart-card {
+      .chart-container {
+        height: 400px;
+      }
+    }
+  }
+}
+
+// Empty state styles
+.ant-empty {
+  .ant-empty-image {
+    margin-bottom: 24px;
+  }
+
+  .ant-empty-description {
+    color: rgba(0, 0, 0, 0.45);
+  }
+}
+
+// Label styles override
+.recharts-label-list text {
+  font-size: 12px;
+  font-weight: 500;
+
+  &[dominant-baseline='auto'] {
+    fill: rgba(0, 0, 0, 0.65);
+  }
+
+  &[dominant-baseline='middle'] {
+    fill: white;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  }
+}
+
+// Legend styles override
+.recharts-default-legend {
+  .recharts-legend-item {
+    padding: 4px 8px !important;
+    border-radius: 4px;
+
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.04);
+    }
+  }
+}

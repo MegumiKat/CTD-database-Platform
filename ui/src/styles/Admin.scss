@@ -1,0 +1,73 @@
+.admin-tabs-bar {
+  margin-bottom: 1rem;
+  background-color: #fff;
+  border-radius: 0.25rem;
+  padding: 0 1rem;
+}
+
+.admin-section {
+  background: #fff;
+  border-radius: 0.25rem;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-action-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.admin-btn {
+  background-color: #1890ff;
+  border: none;
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 0.5rem 1.5rem;
+  transition: all 0.3s ease;
+  &:hover {
+    background-color: #40a9ff;
+  }
+}
+.admin-btn-danger {
+  background-color: #ff4d4f;
+  &:hover {
+    background-color: #ff7875;
+  }
+}
+
+.admin-table {
+  background: transparent;
+  .ant-table-thead > tr > th {
+    background: #fafafa;
+    padding: 0.75rem 1rem;
+    white-space: nowrap;
+  }
+  .ant-table-tbody > tr > td {
+    padding: 0.75rem 1rem;
+    line-height: 1.5;
+    word-break: break-word;
+  }
+}
+
+.admin-modal {
+  .ant-modal-content {
+    padding: 1.25rem;
+  }
+}
+
+.admin-form {
+  margin-top: 1rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

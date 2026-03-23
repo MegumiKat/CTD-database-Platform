@@ -1,0 +1,21 @@
+name: aging_requests
+source:
+  type: postgres
+  connection:
+    host: localhost
+    port: 5432
+    database: CTD_aging_database
+    user: postgres
+    password: Solv@y202503
+  table: aging_requests
+description: A table of aging requests
+columns:
+- name: sample_grade
+  type: string
+  description: The grade of the sample
+- name: id
+  type: integer
+  description: The id of the aging request, the reference to the aging data
+- name: last_updated
+  type: datetime
+  description: The date of the last update
